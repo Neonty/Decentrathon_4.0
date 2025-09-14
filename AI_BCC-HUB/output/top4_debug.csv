@@ -1,0 +1,313 @@
+﻿client_code,rank,product,gain_kzt_per_month,relevance,score
+1,1,Cashback booster,23045.56,1.0,23045.5567
+1,2,Travel card,10488.38,0.951,10233.4049
+1,3,Online cashback card,4641.44,0.869,4337.9898
+1,4,Premium package,3532.5,0.32,2332.1306
+1,5,Fee saver bundle,1042.66,0.925,1003.3825
+2,1,Cashback booster,17922.87,1.0,17922.865
+2,2,Travel card,7128.62,0.844,6573.5098
+2,3,Premium package,4656.26,0.872,4358.322
+2,4,Online cashback card,4581.0,0.865,4270.8555
+2,5,Fee saver bundle,1207.39,0.951,1177.5555
+3,1,Cashback booster,27513.27,1.0,27513.27
+3,2,Travel card,11592.29,0.966,11394.6873
+3,3,Online cashback card,4451.68,0.854,4127.1087
+3,4,Premium package,2594.37,0.015,1317.132
+3,5,Fee saver bundle,884.82,0.743,771.3014
+4,1,Cashback booster,17851.94,1.0,17851.9383
+4,2,Travel card,10235.42,0.947,9961.9182
+4,3,Online cashback card,4398.2,0.85,4067.6384
+4,4,Premium package,3483.96,0.303,2269.069
+4,5,Fee saver bundle,958.11,0.895,907.7536
+5,1,Cashback booster,18065.46,1.0,18065.4633
+5,2,Travel card,10556.66,0.953,10306.3592
+5,3,Online cashback card,5156.62,0.904,4908.0387
+5,4,Premium package,3764.88,0.864,3509.3161
+5,5,Fee saver bundle,929.48,0.889,877.7684
+6,1,Cashback booster,18253.46,1.0,18253.4583
+6,2,Travel card,9728.43,0.936,9415.6034
+6,3,Online cashback card,4254.7,0.837,3908.0589
+6,4,Premium package,3854.88,0.306,2517.2131
+6,5,Fee saver bundle,1073.72,0.933,1037.9952
+7,1,Cashback booster,30476.6,1.0,30476.5967
+7,2,Premium package,9048.61,0.848,8361.1561
+7,3,Online cashback card,4814.17,0.882,4529.6173
+7,4,Travel card,3918.4,0.644,3221.4786
+7,5,Fee saver bundle,1647.56,0.983,1633.4559
+8,1,Cashback booster,44470.14,1.0,44470.1417
+8,2,Premium package,9254.54,0.705,7891.6486
+8,3,Online cashback card,5129.66,0.902,4878.3344
+8,4,Travel card,3805.05,0.636,3113.2152
+8,5,Fee saver bundle,1704.59,0.989,1695.0522
+9,1,Cashback booster,31396.89,1.0,31396.8867
+9,2,Premium package,8777.77,0.851,8122.5234
+9,3,Online cashback card,4528.04,0.86,4212.005
+9,4,Travel card,3721.33,0.631,3033.8287
+9,5,Fee saver bundle,1611.8,0.99,1604.0305
+10,1,Cashback booster,30756.54,1.0,30756.5383
+10,2,Premium package,7647.96,0.871,7154.9388
+10,3,Online cashback card,4136.22,0.826,3776.3485
+10,4,Travel card,3315.6,0.602,2656.4336
+10,5,Fee saver bundle,1843.32,0.992,1835.5901
+11,1,Cashback booster,43853.33,1.0,43853.335
+11,2,Premium package,9702.27,0.883,9133.7612
+11,3,Online cashback card,4507.27,0.859,4188.9196
+11,4,Travel card,3824.14,0.638,3131.3769
+11,5,Fee saver bundle,1462.49,0.974,1443.3471
+12,1,Cashback booster,47143.44,1.0,47143.4417
+12,2,Premium package,6435.9,0.753,5639.8603
+12,3,Online cashback card,4338.78,0.845,4001.563
+12,4,Travel card,4466.25,0.683,3757.2955
+12,5,Fee saver bundle,1912.84,0.992,1905.2331
+13,1,Cashback booster,24932.12,1.0,24932.1233
+13,2,Online cashback card,5537.82,0.924,5326.1927
+13,3,Travel card,4010.6,0.645,3298.184
+13,4,Premium package,2006.07,0.015,1018.2077
+13,5,Fee saver bundle,800.05,0.737,694.7096
+14,1,Cashback booster,19756.56,1.0,19756.5617
+14,2,Online cashback card,6813.81,0.966,6697.4947
+14,3,Travel card,2698.76,0.561,2105.8711
+14,4,Premium package,2367.68,0.277,1511.4332
+14,5,Fee saver bundle,1033.0,0.918,990.7795
+15,1,Cashback booster,25649.08,1.0,25649.08
+15,2,Online cashback card,5663.2,0.929,5462.9083
+15,3,Travel card,3120.54,0.589,2479.0631
+15,4,Premium package,2824.5,0.278,1805.0251
+15,5,Fee saver bundle,1133.88,0.917,1086.9602
+16,1,Cashback booster,18335.91,1.0,18335.9067
+16,2,Online cashback card,5616.96,0.927,5412.5383
+16,3,Travel card,4922.53,0.706,4199.6571
+16,4,Premium package,1898.82,0.015,963.5839
+16,5,Fee saver bundle,927.38,0.771,821.0126
+17,1,Cashback booster,13121.72,1.0,13121.72
+17,2,Online cashback card,5872.18,0.938,5689.8285
+17,3,Travel card,3056.67,0.584,2421.4683
+17,4,Premium package,2916.96,0.308,1907.4671
+17,5,Fee saver bundle,1193.95,0.938,1156.9792
+18,1,Cashback booster,19029.37,1.0,19029.3733
+18,2,Online cashback card,5513.13,0.922,5299.2252
+18,3,Travel card,2727.56,0.563,2131.0237
+18,4,Premium package,2479.21,0.262,1564.5614
+18,5,Fee saver bundle,1025.27,0.921,984.5157
+19,1,Cashback booster,23186.53,1.0,23186.5317
+19,2,Online cashback card,5011.26,0.895,4747.6953
+19,3,FX plan,3214.39,0.902,3056.1361
+19,4,Travel card,3658.16,0.626,2973.966
+19,5,Premium package,3239.27,0.278,2069.3995
+19,6,Fee saver bundle,1192.66,0.949,1162.1418
+20,1,Cashback booster,22315.94,1.0,22315.945
+20,2,Online cashback card,4636.49,0.869,4332.495
+20,3,Travel card,4434.84,0.68,3725.2958
+20,4,FX plan,2934.46,0.874,2749.2086
+20,5,Premium package,3578.74,0.305,2334.4895
+20,6,Fee saver bundle,1044.27,0.911,997.6651
+21,1,Cashback booster,23364.31,1.0,23364.3067
+21,2,Premium package,4792.26,0.888,4522.7538
+21,3,Online cashback card,4652.25,0.87,4349.9927
+21,4,Travel card,4140.1,0.659,3435.1284
+21,5,FX plan,3361.49,0.914,3216.6783
+21,6,Fee saver bundle,1071.8,0.925,1031.4632
+22,1,Cashback booster,18037.0,1.0,18036.9967
+22,2,Online cashback card,4794.37,0.88,4507.6764
+22,3,Travel card,4380.23,0.676,3671.2657
+22,4,FX plan,2898.85,0.87,2710.084
+22,5,Premium package,3271.08,0.274,2083.3074
+22,6,Fee saver bundle,1080.04,0.933,1043.7346
+23,1,Cashback booster,24393.85,1.0,24393.8467
+23,2,Online cashback card,4148.13,0.827,3789.5866
+23,3,Travel card,4211.18,0.664,3504.6958
+23,4,FX plan,3595.94,0.931,3471.1593
+23,5,Premium package,3459.85,0.289,2229.0143
+23,6,Fee saver bundle,1107.99,0.92,1063.564
+24,1,Cashback booster,21451.94,1.0,21451.935
+24,2,Online cashback card,4438.87,0.853,4112.8703
+24,3,Travel card,4329.59,0.673,3621.3602
+24,4,FX plan,3308.22,0.91,3158.618
+24,5,Premium package,3637.5,0.258,2288.3856
+24,6,Fee saver bundle,1262.34,0.96,1237.2234
+25,1,Cashback booster,30242.16,1.0,30242.1567
+25,2,Online cashback card,4970.25,0.892,4702.3725
+25,3,Travel card,5095.28,0.725,4395.6867
+25,4,Premium package,2857.55,0.299,1855.8119
+25,5,Fee saver bundle,1013.52,0.917,971.6805
+26,1,Cashback booster,12466.33,1.0,12466.3333
+26,2,Travel card,11929.31,0.972,11761.1282
+26,3,Online cashback card,4708.45,0.874,4412.3813
+26,4,Premium package,3162.7,0.303,2059.9944
+26,5,Fee saver bundle,1088.7,0.935,1053.318
+27,1,Cashback booster,16313.83,1.0,16313.8317
+27,2,Travel card,9211.95,0.923,8855.2056
+27,3,Online cashback card,4166.61,0.829,3810.1278
+27,4,Premium package,3874.93,0.173,2272.3926
+27,5,Fee saver bundle,1140.45,0.937,1104.4279
+28,1,Cashback booster,16961.08,1.0,16961.075
+28,2,Travel card,9120.0,0.92,8755.062
+28,3,Online cashback card,4195.29,0.832,3842.0037
+28,4,Premium package,3229.14,0.264,2040.0133
+28,5,Fee saver bundle,1074.16,0.934,1038.9057
+29,1,Cashback booster,15652.91,1.0,15652.9133
+29,2,Travel card,9845.33,0.938,9541.8427
+29,3,Online cashback card,4095.93,0.822,3731.5916
+29,4,Premium package,3376.42,0.175,1983.494
+29,5,Fee saver bundle,1022.89,0.92,981.8515
+30,1,Cashback booster,23354.82,1.0,23354.82
+30,2,Travel card,10485.09,0.951,10229.807
+30,3,Online cashback card,4254.51,0.837,3907.8406
+30,4,Premium package,3655.03,0.31,2393.8954
+30,5,Fee saver bundle,1004.39,0.912,960.4124
+31,1,Cashback booster,19741.27,1.0,19741.2733
+31,2,Online cashback card,4630.37,0.868,4325.6999
+31,3,Premium package,4511.81,0.859,4193.3432
+31,4,Travel card,4840.33,0.708,4134.2132
+31,5,Fee saver bundle,1273.13,0.966,1251.3749
+32,1,Cashback booster,18312.33,1.0,18312.325
+32,2,Premium package,9460.14,0.997,9446.3976
+32,3,Online cashback card,4638.33,0.869,4334.5341
+32,4,Travel card,4902.8,0.712,4197.9968
+32,5,Fee saver bundle,1071.58,0.933,1035.5712
+33,1,Cashback booster,20389.47,1.0,20389.465
+33,2,Online cashback card,4908.81,0.888,4634.4219
+33,3,Premium package,4053.39,0.717,3478.9222
+33,4,Travel card,3863.51,0.64,3168.8737
+33,5,Fee saver bundle,1083.8,0.936,1048.9488
+34,1,Cashback booster,24083.3,1.0,24083.305
+34,2,Online cashback card,5304.46,0.912,5070.6349
+34,3,Travel card,4498.37,0.685,3789.2323
+34,4,Premium package,3094.08,0.117,1727.6003
+34,5,Fee saver bundle,1189.16,0.956,1162.8925
+35,1,Cashback booster,20286.49,1.0,20286.4883
+35,2,Premium package,8213.52,0.987,8159.1186
+35,3,Travel card,5057.77,0.723,4357.0991
+35,4,Online cashback card,4232.78,0.835,3883.6779
+35,5,Fee saver bundle,997.86,0.907,951.2538
+36,1,Cashback booster,24102.45,1.0,24102.4533
+36,2,Online cashback card,5411.72,0.917,5188.2722
+36,3,Travel card,4448.45,0.681,3739.4704
+36,4,Premium package,3211.62,0.535,2465.0467
+36,5,Fee saver bundle,948.64,0.892,897.4887
+37,1,Cashback booster,30138.93,1.0,30138.93
+37,2,Online cashback card,5192.6,0.906,4947.6542
+37,3,Premium package,3579.87,0.794,3211.6488
+37,4,Travel card,3775.99,0.634,3085.4825
+37,5,Fee saver bundle,1238.27,0.933,1196.5055
+38,1,Cashback booster,20478.19,1.0,20478.195
+38,2,Premium package,11734.4,0.993,11695.646
+38,3,Online cashback card,5556.76,0.924,5346.8766
+38,4,Travel card,5070.25,0.724,4369.9754
+38,5,Fee saver bundle,982.33,0.904,935.371
+39,1,Cashback booster,12988.02,1.0,12988.0183
+39,2,Online cashback card,5414.37,0.918,5191.1748
+39,3,Premium package,4193.14,0.861,3902.5346
+39,4,Travel card,4116.82,0.658,3413.0937
+39,5,Fee saver bundle,1172.73,0.941,1138.3033
+40,1,Cashback booster,25958.52,1.0,25958.5183
+40,2,Online cashback card,4769.14,0.879,4479.697
+40,3,Travel card,5032.46,0.721,4330.9678
+40,4,Premium package,3890.33,0.285,2498.6308
+40,5,Fee saver bundle,903.21,0.877,847.7849
+41,1,Cashback booster,16840.96,1.0,16840.9567
+41,2,Premium package,4308.58,0.843,3969.5712
+41,3,Online cashback card,4283.54,0.84,3940.1223
+41,4,Travel card,3987.02,0.649,3287.4131
+41,5,Fee saver bundle,1100.4,0.935,1064.4613
+42,1,Cashback booster,17318.33,1.0,17318.3283
+42,2,Premium package,10131.02,0.995,10104.1932
+42,3,Travel card,5459.55,0.749,4775.2661
+42,4,Online cashback card,4367.26,0.847,4033.2298
+42,5,Fee saver bundle,1072.9,0.915,1027.3432
+43,1,Cashback booster,24912.9,1.0,24912.905
+43,2,Online cashback card,4845.56,0.884,4564.3973
+43,3,Travel card,3461.63,0.612,2790.6391
+43,4,Premium package,2860.42,0.283,1835.4172
+43,5,Fee saver bundle,951.66,0.897,902.6813
+44,1,Cashback booster,19976.15,1.0,19976.145
+44,2,Online cashback card,4640.87,0.869,4337.3543
+44,3,Travel card,4219.37,0.665,3513.1523
+44,4,Premium package,2972.0,0.285,1909.0731
+44,5,Fee saver bundle,1293.21,0.953,1262.9674
+45,1,Cashback booster,36437.95,1.0,36437.9533
+45,2,Premium package,22097.49,0.284,14186.1539
+45,3,Travel card,6412.6,0.807,5793.4294
+45,4,Online cashback card,2330.8,0.588,1850.1326
+45,5,Fee saver bundle,1193.58,0.935,1154.695
+46,1,Cashback booster,17986.8,1.0,17986.8017
+46,2,Online cashback card,5517.96,0.923,5304.4959
+46,3,Travel card,3829.68,0.638,3136.4746
+46,4,Premium package,3099.7,0.313,2034.2965
+46,5,Fee saver bundle,1071.28,0.931,1034.3224
+47,1,Cashback booster,19603.14,1.0,19603.1417
+47,2,Travel card,7231.05,0.849,6685.4868
+47,3,Online cashback card,4233.72,0.835,3884.7228
+47,4,Premium package,2894.66,0.099,1591.3254
+47,5,Fee saver bundle,1075.5,0.923,1033.9872
+48,1,Cashback booster,12816.58,1.0,12816.5783
+48,2,Online cashback card,4905.52,0.888,4630.7825
+48,3,Travel card,4322.72,0.672,3614.8336
+48,4,Premium package,3304.22,0.253,2070.01
+48,5,Fee saver bundle,1254.19,0.937,1214.9287
+49,1,Cashback booster,19005.23,1.0,19005.2333
+49,2,Travel card,10224.87,0.946,9950.4568
+49,3,Premium package,5109.64,0.932,4936.7772
+49,4,Online cashback card,4214.5,0.833,3863.3628
+49,5,Fee saver bundle,1168.26,0.939,1132.3401
+50,1,Cashback booster,17764.82,1.0,17764.8167
+50,2,Premium package,9104.37,0.995,9081.442
+50,3,Travel card,5572.45,0.756,4894.0005
+50,4,Online cashback card,4591.71,0.865,4282.7557
+50,5,Fee saver bundle,1014.07,0.913,969.9362
+51,1,Cashback booster,26198.68,1.0,26198.6783
+51,2,Online cashback card,5550.85,0.924,5340.4254
+51,3,Premium package,3995.13,0.857,3709.4775
+51,4,Travel card,3965.82,0.647,3266.8009
+51,5,Fee saver bundle,1148.77,0.93,1108.8325
+52,1,Cashback booster,23742.31,1.0,23742.3067
+52,2,Premium package,8773.68,0.998,8764.3249
+52,3,Travel card,7120.99,0.844,6564.7914
+52,4,Online cashback card,4101.33,0.823,3737.5921
+52,5,Fee saver bundle,1098.6,0.936,1063.3576
+53,1,Cashback booster,20191.08,1.0,20191.0833
+53,2,Online cashback card,4974.65,0.892,4707.2366
+53,3,Travel card,5118.9,0.727,4419.9263
+53,4,Premium package,4689.03,0.765,4138.1584
+53,5,Fee saver bundle,1010.74,0.915,967.8501
+54,1,Cashback booster,19420.01,1.0,19420.0067
+54,2,Travel card,17623.77,0.997,17597.2384
+54,3,Premium package,10809.44,0.997,10795.2365
+54,4,Online cashback card,4162.98,0.829,3806.0864
+54,5,Fee saver bundle,1140.0,0.939,1105.1197
+55,1,Cashback booster,21702.11,1.0,21702.1083
+55,2,Premium package,8487.7,0.998,8480.6879
+55,3,Online cashback card,4719.69,0.875,4424.8469
+55,4,Travel card,4965.05,0.717,4261.6842
+55,5,Gold savings,1531.77,0.971,1509.4495
+55,6,Fee saver bundle,975.71,0.905,929.4384
+56,1,Cashback booster,25323.45,1.0,25323.455
+56,2,Travel card,9414.24,0.928,9075.069
+56,3,Online cashback card,4780.11,0.879,4491.8661
+56,4,Premium package,3520.44,0.296,2282.0079
+56,5,Gold savings,1582.98,0.975,1563.4412
+56,6,Fee saver bundle,1131.26,0.945,1100.0536
+57,1,Cashback booster,20090.35,1.0,20090.3517
+57,2,Premium package,9157.0,0.998,9148.4164
+57,3,Online cashback card,4931.46,0.89,4659.4791
+57,4,Travel card,4978.85,0.718,4275.8886
+57,5,Gold savings,1362.38,0.95,1328.2219
+57,6,Fee saver bundle,958.0,0.894,907.2549
+58,1,Cashback booster,22952.8,1.0,22952.8
+58,2,Online cashback card,5142.39,0.903,4892.3655
+58,3,Travel card,3478.21,0.614,2806.1582
+58,4,Premium package,3003.24,0.272,1909.8236
+58,5,Gold savings,1342.36,0.947,1306.505
+58,6,Fee saver bundle,1048.81,0.924,1008.8227
+59,1,Cashback booster,25947.34,1.0,25947.3367
+59,2,Premium package,9354.88,0.985,9285.8794
+59,3,Online cashback card,5449.35,0.919,5229.478
+59,4,Travel card,4065.98,0.655,3363.7629
+59,5,Gold savings,1396.45,0.955,1365.0226
+59,6,Fee saver bundle,1146.83,0.95,1118.0193
+60,1,Cashback booster,21680.34,1.0,21680.345
+60,2,Online cashback card,4695.11,0.873,4397.5734
+60,3,Travel card,4279.1,0.669,3571.8654
+60,4,Premium package,3675.56,0.185,2176.8706
+60,5,Fee saver bundle,1443.18,0.97,1421.7582
+60,6,Gold savings,1229.94,0.924,1183.2762
